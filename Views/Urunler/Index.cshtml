@@ -1,0 +1,30 @@
+﻿@model List<Urunler>
+
+    <h1>Ürün Listesi</h1>
+    <hr />
+    <br/>
+    <a href="#">+ Yeni Ürün Ekle</a>
+    <br />
+<table>
+<tr>
+    <td>Urun ID</td>
+    <td>Urun Adı</td>
+    <td>Fiyatı</td>
+    <td></td>
+</tr>
+@foreach (var item in Model)
+{
+    <tr>
+            <td>@item.UrunId</td>
+            <td>@item.UrunAd</td>
+            <td>@item.Fiyat</td>
+            <td>
+                <a href="#">Güncelle</a>
+                <a href="#">Sil</a>
+                <a href="#">Satıştan Kaldır</a>
+            </td>
+    </tr>
+}
+
+</table>
+ 
